@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Natural Biogas | Affordable Cooking Gas</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --bg:#0d1117;
+  --card:#161b22;
+  --accent:#00d084;
+  --text:#e6edf3;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  scroll-behavior:smooth;
+}
+
+body{
+  font-family:'Poppins',sans-serif;
+  background:var(--bg);
+  color:var(--text);
+}
+
+header{
+  padding:20px 10%;
+  display:flex;
+  justify-content:space-between;
+  position:fixed;
+  width:100%;
+  background:rgba(13,17,23,0.9);
+  backdrop-filter:blur(10px);
+}
+
+header h2{
+  color:var(--accent);
+}
+
+header a{
+  color:var(--text);
+  margin-left:20px;
+  text-decoration:none;
+}
+
+section{
+  padding:100px 10%;
+}
+
+.hero{
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+}
+
+.hero h1{
+  font-size:2.8rem;
+}
+
+.hero span{
+  color:var(--accent);
+}
+
+.hero p{
+  margin-top:10px;
+  max-width:600px;
+  opacity:0.8;
+}
+
+.btn{
+  display:inline-block;
+  margin-top:20px;
+  padding:12px 25px;
+  background:var(--accent);
+  color:#000;
+  border-radius:5px;
+  text-decoration:none;
+  font-weight:600;
+}
+
+.card{
+  background:var(--card);
+  padding:20px;
+  border-radius:10px;
+  margin-top:20px;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+}
+
+.hidden{
+  opacity:0;
+  transform:translateY(40px);
+  transition:0.6s;
+}
+
+.show{
+  opacity:1;
+  transform:translateY(0);
+}
+
+footer{
+  text-align:center;
+  padding:30px;
+  opacity:0.6;
+}
+
+@media(max-width:768px){
+  .hero h1{
+    font-size:2rem;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h2>Natural Gas</h2>
+  <div>
+    <a href="#benefits">Benefits</a>
+    <a href="#how">How It Works</a>
+    <a href="#faq">FAQ</a>
+    <a href="#contact">Contact</a>
+  </div>
+</header>
+
+<section class="hero hidden">
+  <h1>Clean, Affordable Gas for Every Home</h1>
+  <p>Get high-quality natural biogas for cooking at just ₹700 per cylinder — safe, reliable, and budget-friendly.</p>
+  <a href="#contact" class="btn">Order Now</a>
+</section>
+
+<section class="hidden">
+  <h2>Why You’re Overpaying for Gas</h2>
+  <div class="card">
+    <p>Cooking gas prices keep rising. Every refill hurts your pocket.</p>
+    <ul>
+      <li>Expensive branded cylinders</li>
+      <li>Low-quality alternatives</li>
+      <li>Unreliable supply</li>
+    </ul>
+    <p>You pay more… and still get less.</p>
+  </div>
+</section>
+
+<section class="hidden">
+  <h2>Our Solution</h2>
+  <div class="card">
+    <p>Switch to natural biogas that’s affordable, clean, and reliable.</p>
+    <ul>
+      <li>Consistent flame</li>
+      <li>Safe for home use</li>
+      <li>Budget-friendly pricing</li>
+    </ul>
+  </div>
+</section>
+
+<section id="benefits" class="hidden">
+  <h2>Key Benefits</h2>
+  <div class="grid">
+
+    <div class="card">
+      <h3>🔥 Affordable</h3>
+      <p>Save money on every refill with ₹700 pricing.</p>
+    </div>
+
+    <div class="card">
+      <h3>🌱 Eco-Friendly</h3>
+      <p>Clean natural gas that’s better for the environment.</p>
+    </div>
+
+    <div class="card">
+      <h3>⚡ Reliable</h3>
+      <p>Steady flame and consistent performance.</p>
+    </div>
+
+  </div>
+</section>
+
+<section id="how" class="hidden">
+  <h2>How It Works</h2>
+  <div class="grid">
+
+    <div class="card">
+      <h3>1. Order</h3>
+      <p>Place your request easily.</p>
+    </div>
+
+    <div class="card">
+      <h3>2. Delivery</h3>
+      <p>Get fast doorstep delivery.</p>
+    </div>
+
+    <div class="card">
+      <h3>3. Use</h3>
+      <p>Start cooking instantly.</p>
+    </div>
+
+  </div>
+</section>
+
+<section class="hidden">
+  <h2>What Customers Say</h2>
+  <div class="card">
+    <p>“Saved money every month. Works perfectly.”</p>
+    <p>“Same performance as big brands but cheaper.”</p>
+    <p>“Reliable and easy to use.”</p>
+  </div>
+</section>
+
+<section id="faq" class="hidden">
+  <h2>FAQ</h2>
+
+  <div class="card">
+    <p><strong>Is it safe?</strong><br>Yes, designed for safe home use.</p>
+  </div>
+
+  <div class="card">
+    <p><strong>How long does it last?</strong><br>Depends on usage, suitable for daily cooking.</p>
+  </div>
+
+  <div class="card">
+    <p><strong>Do you deliver?</strong><br>Yes, doorstep delivery available.</p>
+  </div>
+
+  <div class="card">
+    <p><strong>Installation needed?</strong><br>No special setup required.</p>
+  </div>
+
+  <div class="card">
+    <p><strong>Why choose you?</strong><br>Affordable + natural gas + reliable.</p>
+  </div>
+
+</section>
+
+<section id="contact" class="hidden">
+  <h2>Order Now</h2>
+  <p>Stop paying more for cooking gas. Switch today.</p>
+  <a href="mailto:youremail@example.com" class="btn">Contact Us</a>
+</section>
+
+<footer>
+  <p>© 2026 Natural Gas. All rights reserved.</p>
+</footer>
+
+<script>
+const observer = new IntersectionObserver(entries=>{
+  entries.forEach(entry=>{
+    if(entry.isIntersecting){
+      entry.target.classList.add("show");
+    }
+  });
+});
+
+document.querySelectorAll(".hidden").forEach(el=>{
+  observer.observe(el);
+});
+</script>
+
+</body>
+</html>
